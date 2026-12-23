@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rinox Sistemas · Lojas virtuais para desmontadoras</title>
+<meta name="description" content="Rinox Sistemas: plataforma de lojas virtuais para desmontadoras de veículos.">
+<style>
+  :root { --fundo: #0b0b0e; --cartao: #15151a; --linha: #26262e; --texto: #f4f4f5; --suave: #a1a1aa; --marca: #f43f46; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.6; }
+  .miolo { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 24px 0; border-bottom: 1px solid var(--linha); }
+  .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .08em; }
+  .logo b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--marca); font-size: 1.4rem; }
+  .logo small { color: var(--suave); font-weight: 500; }
+  .capa { padding: 96px 0 72px; background: radial-gradient(60% 70% at 80% 20%, rgba(244,63,70,.20), transparent 70%); }
+  .selo { display: inline-block; border: 1px solid var(--linha); border-radius: 999px; padding: 6px 14px; font-size: .85rem; color: var(--suave); }
+  h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.08; margin: 24px 0 16px; max-width: 15ch; }
+  h1 span { color: var(--marca); }
+  .capa p { font-size: 1.2rem; color: var(--suave); max-width: 56ch; margin: 0; }
+  h2 { font-size: 1.6rem; margin: 0 0 24px; }
+  .grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); padding-bottom: 80px; }
+  article { background: var(--cartao); border: 1px solid var(--linha); border-top: 3px solid var(--marca); border-radius: 14px; padding: 24px; }
+  article h3 { margin: 0 0 8px; font-size: 1.1rem; }
+  article p { margin: 0; color: var(--suave); }
+  footer { border-top: 1px solid var(--linha); padding: 28px 0 40px; color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><div class="miolo logo"><b>R</b> RINOX <small>SISTEMAS</small></div></header>
+<main>
+  <section class="capa">
+    <div class="miolo">
+      <span class="selo">Plataforma em desenvolvimento</span>
+      <h1>A loja virtual feita para <span>desmontadoras</span></h1>
+      <p>Cada desmontadora com a sua própria loja, pensada para quem vende peça usada, uma a uma.</p>
+    </div>
+  </section>
+  <section class="miolo">
+    <h2>O que estamos construindo</h2>
+    <div class="grade">
+      <article><h3>Peças e estoque</h3><p>Integração com o Tiny: o que muda lá acompanha a loja.</p></article>
+      <article><h3>Localização da peça</h3><p>O vendedor acha rápido onde ela está guardada.</p></article>
+      <article><h3>Frete pelo CEP</h3><p>Cotação na hora, e peça grande segue para atendimento no WhatsApp.</p></article>
+      <article><h3>Pagamento da própria loja</h3><p>Conexão com a conta do lojista no meio de pagamento.</p></article>
+      <article><h3>Visual à escolha</h3><p>Modelos de loja prontos, bons de ver no celular.</p></article>
+      <article><h3>Cada loja separada</h3><p>Os dados de uma loja não se misturam com os de outra.</p></article>
+    </div>
+  </section>
+</main>
+<footer><div class="miolo">Rinox Sistemas</div></footer>
+</body>
+</html>
